@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mis XV Años · Valentina (Ejemplo)</title>
+<meta name="description" content="Invitación digital de ejemplo para XV años: cuenta regresiva, ubicación, itinerario, galería y confirmación por WhatsApp.">
+<style>
+:root{--rosa:#c2185b;--rosa2:#f8bbd0;--dorado:#b8860b;--crema:#fff8f5;--texto:#4a2c3a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--crema);color:var(--texto);text-align:center}
+.ejemplo{background:var(--rosa);color:#fff;font-family:Arial,sans-serif;font-size:14px;padding:10px;font-weight:bold}
+section{padding:48px 20px;max-width:640px;margin:0 auto}
+.hero{background:linear-gradient(160deg,#fce4ec,#f8bbd0 55%,#f48fb1);padding:70px 20px 60px}
+.flor{font-size:44px}
+h1{font-size:52px;color:var(--rosa);font-style:italic;margin:10px 0}
+.nombre{font-size:64px;color:var(--dorado);font-style:italic;line-height:1.1}
+.fecha{font-size:22px;margin-top:16px;letter-spacing:2px}
+h2{color:var(--rosa);font-size:32px;font-style:italic;margin-bottom:18px}
+p{font-size:18px;line-height:1.6}
+.cuenta{display:flex;gap:10px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+.cuenta div{background:#fff;border:2px solid var(--rosa2);border-radius:14px;padding:14px 10px;min-width:72px;box-shadow:0 4px 14px rgba(194,24,91,.12)}
+.cuenta b{display:block;font-size:32px;color:var(--rosa)}
+.cuenta span{font-family:Arial,sans-serif;font-size:12px;text-transform:uppercase;letter-spacing:1px}
+.boton{display:inline-block;background:var(--rosa);color:#fff;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;font-size:18px;padding:16px 30px;border-radius:999px;margin-top:22px;box-shadow:0 6px 18px rgba(194,24,91,.35)}
+.boton.verde{background:#25d366}
+.boton:active{transform:scale(.97)}
+.tarjeta{background:#fff;border-radius:18px;padding:28px 22px;box-shadow:0 6px 20px rgba(0,0,0,.07);margin-top:16px}
+.itinerario{text-align:left;font-size:18px;line-height:2}
+.itinerario b{color:var(--rosa)}
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.foto{height:170px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:56px;color:#fff}
+.f1{background:linear-gradient(140deg,#f48fb1,#c2185b)}.f2{background:linear-gradient(140deg,#ce93d8,#8e24aa)}
+.f3{background:linear-gradient(140deg,#ffcc80,#ef6c00)}.f4{background:linear-gradient(140deg,#90caf9,#1565c0)}
+.foto small{display:block;font-size:13px;font-family:Arial,sans-serif}
+input,select{width:100%;padding:14px;font-size:17px;border:2px solid var(--rosa2);border-radius:12px;margin-top:12px;font-family:Arial,sans-serif}
+button.boton{border:none;cursor:pointer;width:100%}
+footer{background:#fce4ec;padding:34px 20px;font-family:Arial,sans-serif;font-size:15px;line-height:1.7}
+.precio{font-size:20px}.precio b{color:var(--rosa)}
+</style>
+</head>
+<body>
+<div class="ejemplo">✨ INVITACIÓN DE EJEMPLO · Así se vería la tuya ✨</div>
+<div class="hero">
+  <div class="flor">🌸</div>
+  <h1>Mis XV Años</h1>
+  <div class="nombre">Valentina</div>
+  <p class="fecha">SÁBADO 19 · JUNIO · 2027</p>
+  <p style="margin-top:14px">Con la bendición de mis papás,<br>te invito a celebrar conmigo 💖</p>
+</div>
+<section>
+  <h2>Faltan…</h2>
+  <div class="cuenta">
+    <div><b id="d">0</b><span>Días</span></div>
+    <div><b id="h">0</b><span>Horas</span></div>
+    <div><b id="m">0</b><span>Minutos</span></div>
+    <div><b id="s">0</b><span>Segundos</span></div>
+  </div>
+</section>
+<section>
+  <h2>📍 Lugar</h2>
+  <div class="tarjeta">
+    <p><b>Salón Jardín Las Flores</b> (ejemplo)<br>Teziutlán, Puebla<br>Recepción 6:00 p.m.</p>
+    <a class="boton" href="https://www.google.com/maps/search/?api=1&amp;query=Teziutl%C3%A1n+Puebla" target="_blank" rel="noopener">Ver ubicación en Maps</a>
+  </div>
+</section>
+<section>
+  <h2>🕐 Itinerario</h2>
+  <div class="tarjeta itinerario">
+    <p><b>5:00 p.m.</b> — Misa de acción de gracias<br>
+    <b>6:00 p.m.</b> — Recepción<br>
+    <b>7:00 p.m.</b> — Vals y brindis 🥂<br>
+    <b>8:00 p.m.</b> — Cena<br>
+    <b>9:00 p.m.</b> — ¡A bailar! 💃</p>
+  </div>
+</section>
+<section>
+  <h2>📸 Galería</h2>
+  <p>Aquí van tus fotos favoritas</p>
+  <div class="galeria">
+    <div class="foto f1"><div>👑<small>Tu foto aquí</small></div></div>
+    <div class="foto f2"><div>🌷<small>Tu foto aquí</small></div></div>
+    <div class="foto f3"><div>✨<small>Tu foto aquí</small></div></div>
+    <div class="foto f4"><div>💖<small>Tu foto aquí</small></div></div>
+  </div>
+</section>
+<section>
+  <h2>🎁 Mesa de regalos</h2>
+  <div class="tarjeta">
+    <p>Tu presencia es mi mejor regalo 💝<br>Si gustas, habrá lluvia de sobres en la recepción.</p>
+    <p style="margin-top:14px"><b>Código de vestimenta:</b> formal 👗🤵<br>Evitar color rosa, por favor.</p>
+  </div>
+</section>
+<section>
+  <h2>✅ Confirma tu asistencia</h2>
+  <div class="tarjeta">
+    <input id="nombre" type="text" placeholder="Tu nombre">
+    <select id="personas">
+      <option value="1">Voy solo(a) · 1 persona</option>
+      <option value="2">2 personas</option>
+      <option value="3">3 personas</option>
+      <option value="4">4 personas</option>
+    </select>
+    <button class="boton verde" id="confirmar" type="button">Confirmar por WhatsApp</button>
+    <p id="aviso" style="margin-top:12px;font-family:Arial,sans-serif;font-size:15px"></p>
+  </div>
+</section>
+<footer>
+  <p class="precio">¿Quieres una invitación así?<br>
+  <b>Básica $490</b> · <b>Premium $790</b> pago único</p>
+  <p>XV años, bodas y cumpleaños 🎉<br>
+  <a href="https://wa.me/522311006325?text=Hola%2C%20quiero%20una%20invitaci%C3%B3n%20digital" style="color:var(--rosa);font-weight:bold">WhatsApp 231 100 6325</a></p>
+</footer>
+<script>
+var meta=new Date('2027-06-19T18:00:00-06:00').getTime();
+function tick(){
+  var dif=Math.max(0,meta-Date.now());
+  document.getElementById('d').textContent=Math.floor(dif/86400000);
+  document.getElementById('h').textContent=Math.floor(dif/3600000)%24;
+  document.getElementById('m').textContent=Math.floor(dif/60000)%60;
+  document.getElementById('s').textContent=Math.floor(dif/1000)%60;
+}
+tick();setInterval(tick,1000);
+document.getElementById('confirmar').addEventListener('click',function(){
+  var n=document.getElementById('nombre').value.trim();
+  var p=document.getElementById('personas').value;
+  if(!n){document.getElementById('aviso').textContent='Escribe tu nombre para confirmar 💖';return;}
+  var txt='Hola, soy '+n+'. Confirmo mi asistencia a los XV de Valentina (ejemplo). Somos '+p+' persona(s).';
+  window.open('https://wa.me/522311006325?text='+encodeURIComponent(txt),'_blank');
+});
+</script>
+</body>
+</html>
